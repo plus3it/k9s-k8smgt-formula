@@ -18,6 +18,8 @@ Configure K9s for {{ known_local_user }}:
 
 Configure K9s Skins for {{ known_local_user }}:
   file.recurse:
+    - exclude_pat:
+      - '.gitkeep'
     - makedirs: True
     - name: 'C:\\Users\\{{known_local_user }}\\{{ k9s_rel_path }}\\skins'
     - require:
