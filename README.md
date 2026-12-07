@@ -37,8 +37,8 @@ Executes the `package` state's `clean` function to uninstall the K9S CLI utility
 
 ### k9s-k8smgt.config
 
-Executes the `config` state to install the K9S CLI utility for managing Kubernetes clusters. This includes only the utility's user-configuration template files.
+Executes the `config` state to write the K9S CLI utility's configuration. This includes only the utility's user-configuration template files.
 
 ### k9s-k8smgt.config.clean
 
-Executes the `config` state's `clean` function to uninstall the K9S CLI utility for managing Kubernetes clusters. This includes only the utility's user-configuration template files.
+Executes the `config` state's `clean` function to remove the K9S CLI utility's configuration. This includes only the utility's user-configuration template files.
