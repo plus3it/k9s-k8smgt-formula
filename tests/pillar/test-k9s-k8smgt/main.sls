@@ -1,13 +1,9 @@
-chrome:
-  lookup:
-    installer_uri_win: 'https://dl.google.com/chrome/install/ChromeStandaloneSetup64.exe'
-    installer_uri_lin: 'https://dl.google.com/linux/direct/google-chrome-stable_current_x86_64.rpm'
 k9s-k8smgt:
   lookup:
     {%- if grains.os_family == "RedHat" %} 	# Configure for ELx Linux distros
     pkg:
       name: 'https://github.com/derailed/k9s/releases/download/v0.50.18/k9s_linux_amd64.rpm'
-    {%- elif grains.os_family == "Windows" %}	# COnfigure for Windows-based hosts
+    {%- elif grains.os_family == "Windows" %}	# Configure for Windows-based hosts
     pkg:
       name: 'https://github.com/derailed/k9s/releases/download/v0.50.18/k9s_Windows_amd64.zip'
     {%- endif %}
